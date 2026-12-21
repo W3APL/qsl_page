@@ -144,7 +144,7 @@ Via <https://www.contestcalendar.com/fivewkcal.php>.
 
 We’re just going to cover the contests for the next few days, as there are a LOT of them for the month.
 
-_November 30 - December 6_
+### November 30 - December 6
 
 | Contest                         | Date/Time                    |
 | ------------------------------- | ---------------------------- |
@@ -156,7 +156,8 @@ _November 30 - December 6_
 | VHF-UHF FT8 Activity Contest-NA | 0000Z-0500Z, Dec 3           |
 | Walk for the Bacon QRP Contest  | 0000Z-0100Z, Dec 3           |
 | - and -                         | 0200Z-0300Z, Dec 4           |
-| NRAU 10m Activity Contest       | 1800Z-1900Z, Dec 3 (CW)      |
+| NRAU 10m Activity Contest       |                              |
+| - CW -                          | 1800Z-1900Z, Dec 3           |
 | - SSB -                         | 1900Z-2000Z, Dec 3           |
 | - FM -                          | 2000Z-2100Z, Dec 3           |
 | - Digi                          | 2100Z-2200Z, Dec 3           |
@@ -171,7 +172,7 @@ _November 30 - December 6_
 | INORC Contest                   | 1400Z, Dec 5 to 1359Z, Dec 6 |
 | FT Challenge                    | 1800Z, Dec 5 to 2359Z, Dec 6 |
 
-_December 7 - 13_
+### December 7 - 13
 
 | Contest                                    | Date/Time                      |
 | ------------------------------------------ | ------------------------------ |
@@ -188,7 +189,7 @@ _December 7 - 13_
 | International Naval Contest                | 1600Z, Dec 12 to 1559Z, Dec 13 |
 | QRP ARCI Holiday Homebrew Sprint           | 2000Z-2300Z, Dec 13            |
 
-_December 14 - 20_
+### December 14 - 20
 
 | Contest                                 | Date/Time                      |
 | --------------------------------------- | ------------------------------ |
@@ -206,7 +207,7 @@ _December 14 - 20_
 | ARRL Rookie Roundup, CW                 | 1800Z-2359Z, Dec 20            |
 | Run for the Bacon QRP Contest           | 2300Z, Dec 20 to 0100Z, Dec 21 |
 
-_December 21 - 27_
+### December 21 - 27
 
 | Contest                      | Date/Time                      |
 | ---------------------------- | ------------------------------ |
@@ -217,7 +218,7 @@ _December 21 - 27_
 | RAC Winter Contest           | 0000Z-2359Z, Dec 27            |
 | RAEM Contest                 | 0000Z-1159Z, Dec 27            |
 
-_December 28 - January 3_
+### December 28 - January 3
 
 | Contest                                | Date/Time                    |
 | -------------------------------------- | ---------------------------- |
