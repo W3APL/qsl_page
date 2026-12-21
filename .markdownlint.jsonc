@@ -1,0 +1,26 @@
+{
+  // Keep default rules enabled, then override only what this repo needs
+  "default": true,
+
+  // Allow a longer line length (or disable MD013 entirely)
+  "MD013": {
+    "line_length": 120,
+    "tables": false,
+    "code_blocks": false,
+    "headings": false,
+  },
+
+  // Allow duplicate headings under different parent sections
+  "MD024": {
+    "siblings_only": true,
+  },
+
+  // Disable inline HTML checks (MD033) for custom badges or collapsible sections
+  "MD033": false,
+
+  // Allow emphasis as headings (like it is a subtitle)
+  "MD036": false,
+
+  // Example: Allow files without a top-level H1 (useful for templates or snippets)
+  "MD041": false,
+}
