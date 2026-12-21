@@ -15,6 +15,9 @@
     "siblings_only": true,
   },
 
+  // Allow multiple top-level headings
+  "MD025": false,
+
   // Disable inline HTML checks (MD033) for custom badges or collapsible sections
   "MD033": false,
 
