@@ -77,7 +77,7 @@ The solar conditions show:
   - Nuclear Ship Savannah ARC, Port of Baltimore, MD
   - Target Frequencies/Bands - 7, 14, 18, 21, 28 MHz
   - QSL via Ulis Fleming, 980 Patuxent Rd, Odenton, MD 21113
-- Oct 10th - 1400Z-2000Z - [New York State Pathways Through History (W2RME)](CVARA.net)
+- Oct 10th - 1400Z-2000Z - [New York State Pathways Through History (W2RME)](https://cvara.net)
   - Chenango Valley Amateur Radio Association/Chenango County Historical Society, Norwich, NY
   - Target Frequencies/Bands - 3.815 MHz, 7.215 MHz, 14.205 MHz, 28.360 MHz
   - QSL via Chenango Valley Amateur Radio Association, PO Box 1324, Norwich, NY 13815

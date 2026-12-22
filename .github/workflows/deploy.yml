@@ -54,20 +54,20 @@ jobs:
         # A wrong post date, broken YAML, leftover merge conflict, or similar
         # stops the run here, so the live site stays as it was.
         env:
-          SKIP: check-nbsp,markdownlint-cli2,prettier
+          SKIP: check-nbsp,check-links,markdownlint-cli2,prettier
         run: |
           pipx install pre-commit==4.7.0
           make check
 
-      - name: Check formatting (warnings only)
+      - name: Check formatting and links (warnings only)
         timeout-minutes: 5
         # Posts added directly on GitHub skip the local commit hooks, so
-        # formatting problems are reported but don't hold up the deploy.
+        # these problems are reported but don't hold up the deploy.
         # Prettier edits files in place, so put them back afterward.
         run: |
-          for hook in check-nbsp markdownlint-cli2 prettier; do
+          for hook in check-nbsp check-links markdownlint-cli2 prettier; do
             pre-commit run "$hook" --all-files --show-diff-on-failure ||
-              echo "::warning title=Formatting::$hook found problems, see the log. Run 'make check' locally to fix them."
+              echo "::warning title=Post check::$hook found problems, see the log. Run 'make check' locally to fix them."
           done
           git restore .
 

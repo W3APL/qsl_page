@@ -207,8 +207,9 @@ _So many Special Events stations through the month, but I will highlight the upc
 - Sep 5-Sep 7, 1600Z-1600Z, [Return to Paradise #48 - K7RDG](https://www.k7rdg.org), Sierra Vista, AZ. Cochise Amateur
   Radio Assoc. 3890 7.225 14.070 14.285. Certificate. Cochise ARA, PO Box 1855, Sierra Vista, AZ 85636-1855. Return to
   Paradise 48th Anniversary, Voice, FT8/FT4/JS8.
-- Sep 5, 1200Z-2000Z, W2GSB POTA Activation W2GSB, Babylon, NY. [Great South Bay Amateur Radio Club](www.gsbarc.org).
-  14.245, 28.500, 21.325, 7.275. QSL GSBARC POTA Station, 200 East Sunrise Hwy, Lindenhurst, NY 11757.
+- Sep 5, 1200Z-2000Z, W2GSB POTA Activation W2GSB, Babylon, NY.
+  [Great South Bay Amateur Radio Club](https://www.gsbarc.org). 14.245, 28.500, 21.325, 7.275. QSL GSBARC POTA Station,
+  200 East Sunrise Hwy, Lindenhurst, NY 11757.
 - Sep 5, 1300Z-2100Z, [W8OG Special Event 250th Birthday Celebration](https://w8og.org), Springfield, Oh. Clark County
   Armature Radio Association. 3.900, 7.280, 14.280, 28.600. QSL W8OG Special Event, <https://w8og.org>, Springfield, OH
   45501-2911. When requesting a QSL card please enclose a self addressed postage paid envelope.

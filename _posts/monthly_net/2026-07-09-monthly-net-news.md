@@ -114,7 +114,7 @@ SOOOOOO Many, I am not going to read them on air, but pay attention to the Slack
 three to highlight:
 
 - Jun 11-Jul 19, 0000Z-2359Z,
-  [Football/Futbol On The Air - the 2026 World Soccer Tournament - W1C, W2C, K0C, K4C, W5C, VC3F and VB7F, W5C](www.wc2026ses.org)
+  [Football/Futbol On The Air - the 2026 World Soccer Tournament - W1C, W2C, K0C, K4C, W5C, VC3F and VB7F, W5C](https://www.wc2026ses.org)
   is on 14.074. Certificate & QSL. Ron Franklin , 120 PR 22223, Whitney, TX 76692.
   [info@wc2026ses.org](mailto:info@wc2026ses.org)
 - Jun 12-Jul 19, 0000Z-2300Z, [World Soccer Tournament - WM3PEN](https://www.qrz.com/db/WM3PEN), Philadelphia, PA.
@@ -147,8 +147,8 @@ three to highlight:
   Blvd., Severna Park, MD 21146-1368. WW-2.us
 - Jul 18, 1000Z-1400Z, CEDAR POINT LIGHTHOUSE ON THE AIR K3HKI, Lexington Park, MD. St. Mary's County Amateur Radio
   Association. 7.205 Mhz 14.230 Mhz 21.300 Mhz 28.335 Mhz. QSL. SMCARA, P.O. Box 364, California, MD 20619.
-- Jul 18, 1330Z-2100Z, [NS Savannah Launch Anniversary - K3S](qrz.com/db/k3s), Port of Baltimore. Nuclear Ship Savannah
-  ARC. 7,14,18,21,28 MHz. QSL. Ulis Fleming, 980 Patuxent Road, Odenton, MD 21113.
+- Jul 18, 1330Z-2100Z, [NS Savannah Launch Anniversary - K3S](https://www.qrz.com/db/k3s), Port of Baltimore. Nuclear
+  Ship Savannah ARC. 7,14,18,21,28 MHz. QSL. Ulis Fleming, 980 Patuxent Road, Odenton, MD 21113.
 - Jul 20-Jul 25, 1300Z-2000Z, [EAA Airventure Worlds Largest Airshow - W9ZL](https://fcarc.club), Oshkosh, WI. Fox
   Cities Amateur Radio Club. 7.250 14.275 50.150. Certificate. FCARC W9ZL special event station, PO Box 2346, Appleton,
   WI 54912. FCARC.club

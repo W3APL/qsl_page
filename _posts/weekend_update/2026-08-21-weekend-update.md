@@ -37,8 +37,8 @@ Y’all feel like a bit of a drive, right!?!
 
 ## Special Event Stations
 
-- Aug 22, 1330Z-2100Z, [NS Savannah Maiden Voyage Anniversary (K3S)](qrz.com/db/k3s), Port of Baltimore. Nuclear Ship
-  Savannah ARC. 7,14,18,21,28 MHz. QSL. Ulis Fleming, 980 Patuxent Road, Odenton, MD 21113.
+- Aug 22, 1330Z-2100Z, [NS Savannah Maiden Voyage Anniversary (K3S)](https://www.qrz.com/db/k3s), Port of Baltimore.
+  Nuclear Ship Savannah ARC. 7,14,18,21,28 MHz. QSL. Ulis Fleming, 980 Patuxent Road, Odenton, MD 21113.
 - Aug 23, 1700Z-2100Z, [Green Valley Amateur Radio Club 47th Anniversary (WE7GV)](https://www.qrz.com/db/WE7GV),
   Sahuarita, AZ. Green Valley Amateur Radio Club. 14.242 14.246 14.248. Certificate & QSL. Tom Lang K7VOA, 1085 W EL
   TORO RD, 1085 W EL TORO RD, Sahuarita, AZ 85629.

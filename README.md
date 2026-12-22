@@ -137,9 +137,9 @@ The repo uses [pre-commit](https://pre-commit.com) to check the files in each co
 make hooks
 ```
 
-Each commit then checks for stray invisible spaces, wrong post dates or UTC offsets, Markdown formatting, broken YAML,
-and files over 1000 KB. If Prettier reformats a file, the commit stops so you can review the change; `git add` the file
-and commit again.
+Each commit then checks for stray invisible spaces, links missing `https://`, wrong post dates or UTC offsets, Markdown
+formatting, broken YAML, and files over 1000 KB. If Prettier reformats a file, the commit stops so you can review the
+change; `git add` the file and commit again.
 
 - `make check` runs the same checks on every file.
 - `make check-nbsp` lists invisible spaces that came in with pasted text, and `make fix-nbsp` removes them. Ones between
@@ -150,9 +150,9 @@ and commit again.
 ## Deploying
 
 Pushing to `main` runs the GitHub Action in `.github/workflows/deploy.yml`, which runs `make check`, builds the site,
-and mirrors `_site/` to <https://qsl.net> over encrypted FTP (FTPS). Formatting problems only show as warnings, but any
-other failed check stops the deploy and the live site stays as it was. The workflow can also be run by hand from the
-Actions tab; manual runs default to a dry run that only reports what would change.
+and mirrors `_site/` to <https://qsl.net> over encrypted FTP (FTPS). Formatting and link problems only show as warnings,
+but any other failed check stops the deploy and the live site stays as it was. The workflow can also be run by hand from
+the Actions tab; manual runs default to a dry run that only reports what would change.
 
 ## Theme overrides
 

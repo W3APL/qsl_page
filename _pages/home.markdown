@@ -37,10 +37,18 @@ On the first Thursday of the month at 17:30 ET, the club holds a net that is ope
 
 147.135 MHz/+0.6 MHz - PL 156.7 Hz
 
+To check in, follow the directions net control gives during the net.
+
 ## Beacons
 
 The club operates six simultaneous beacon transmitters on-site at APL. Beacon transmitters are keyed using a common
 keyer.
+
+- **Callsign:** W3APL
+- **Grid square:** FM19ne
+
+The club helped change the FCC rules to allow unattended beacons like these. [Read the
+story]({{ '/about/#changing-the-rules-on-beacons' | relative_url }}).
 
 | Band (m) | Frequency (MHz) | Mode      | Power (W) | Antenna Type   | Height (HAAT) | Height (ASL) | Status  |
 | -------- | --------------- | --------- | --------- | -------------- | ------------- | ------------ | ------- |

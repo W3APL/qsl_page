@@ -57,28 +57,28 @@ with the rest of the bands being fair to good.
   club and special event call signs, W0ZSW, W0EQO, and W0H. Please listen for stations calling CQ Radio Camp, and give
   us a contact! Sponsored by the Handiham Radio Club & Handiham Radio Club of Minnesota. Contact
   [fred@wb4aej.com](mailto:fred@wb4aej.com)
-- Sep 11-Sep 12, 1200Z-0100Z, Pentagon 25th Anniversary of September 11, 2001 - [K4AF](k4AF.org), Fairfax, VA. K4AF. 20
-  meters 40 Meters. QSL. K4AF, P. O . Box 2322, Arlington, VA 22202.
+- Sep 11-Sep 12, 1200Z-0100Z, Pentagon 25th Anniversary of September 11, 2001 - [K4AF](https://k4af.org), Fairfax, VA.
+  K4AF. 20 meters 40 Meters. QSL. K4AF, P. O . Box 2322, Arlington, VA 22202.
 - Sep 11-Sep 13, 1300Z-1700Z, The RC Jamboree Weekend W2A, Red Hook, NY. OMARC. 7 14 21 28. QSL. Scott Miller, 141
   Bruynswick Road, New Paltz, NY 12561.
 - Sep 12, 1500Z-2100Z, 60th Anniversary Special Event Station - WA0CJU, Waseca, MN. Viking Amateur Radio Society. 14.074
   14.250 7.074 7.225. Certificate & QSL. Kevin F Dirks, 1705 Clear Lake Drive, Waseca, MN 56093. QSL information is on
   our QRZ page. SASE will be required. Certificate will be folded to fit SASE provided. Contact
   [wasecavars@yahoo.com](mailto:wasecavars@yahoo.com).
-- Sep 12, 1700Z-2359Z, 9/11 25th Anniversary - [NI6IW](www.qrz.com/db/ni6iw), San Diego, CA. USS Midway Museum Ship
-  CV-41 COMEDTRA NI6IW. 7.250 14.320 14.070 PSK31 DStar on PAPA System Repeaters. QSL. USS Midway Museum Ship CV-41
+- Sep 12, 1700Z-2359Z, 9/11 25th Anniversary - [NI6IW](https://www.qrz.com/db/ni6iw), San Diego, CA. USS Midway Museum
+  Ship CV-41 COMEDTRA NI6IW. 7.250 14.320 14.070 PSK31 DStar on PAPA System Repeaters. QSL. USS Midway Museum Ship CV-41
   COMEDTRA NI6IW, 910 N Harbor Drive, San Diego, CA 92101.
-- Sep 12, 1330Z-2100Z, Baltimore Defender's Day - [K3S](qrz.com/db/k3s), Port of Baltimore. Nuclear Ship Savannah ARC.
-  7,14,18,21,28 MHz. QSL. Ulis Fleming, 980 Patuxent Rd, Odenton, MD 21113.
+- Sep 12, 1330Z-2100Z, Baltimore Defender's Day - [K3S](https://www.qrz.com/db/k3s), Port of Baltimore. Nuclear Ship
+  Savannah ARC. 7,14,18,21,28 MHz. QSL. Ulis Fleming, 980 Patuxent Rd, Odenton, MD 21113.
 - Sep 12-Sep 20, 0000Z-2359Z, Route 66 On the Air - W6H, Rio Rancho, NM. Albuquerque DX Association. 7266 14074
   14266 18080. QSL. [Bill Mader W6H](https://www.qrz.com/db/W6H), 4701 Sombrerete Rd SE, Rio Rancho, NM 87124.
 - Sep 12, 1500Z-2100Z, VARS 60th Anniversary Special Event Station - WA0CJU, Waseca, MN. Viking Amateur Radio Society.
   14.275 MHz 7.250 MHz 14.074 MHz 7.074 MHz. Certificate & QSL. Kevin Dirks, 1705 Clear Lake Dr, Waseca, MN 56093.
   Certificate and QSL information, along with a brief history, may also be found on QRZ. Contact
   [wa0jgt@arrl.net](mailto:wa0jgt@arrl.net).
-- Sep 13, 1000Z-1600Z, Blue Ridge Bonanza - [W4CA](W4CA.com), Roanoke, VA. Roanoke Valley ARC. 7.220 14.250. QSL.
-  Roanoke Valley ARC, PO Box 2002 , Roanoke, VA 24009. Blue Ridge Bonanza is a yearly celebration of the creation of the
-  Blue Ridge Parkway, Members and others will be at different locations on the parkway with stations ex W4CA/Mile
+- Sep 13, 1000Z-1600Z, Blue Ridge Bonanza - [W4CA](https://w4ca.com), Roanoke, VA. Roanoke Valley ARC. 7.220 14.250.
+  QSL. Roanoke Valley ARC, PO Box 2002 , Roanoke, VA 24009. Blue Ridge Bonanza is a yearly celebration of the creation
+  of the Blue Ridge Parkway, Members and others will be at different locations on the parkway with stations ex W4CA/Mile
   Marker.
 
 ## State QSO Contests

@@ -55,11 +55,11 @@ the same from last week), and K index of 0 (lower is better, 0= VERY quiet and s
   will be 4 stations on the air this year: W3C, W0C, W4C and W8C. A QSL card and a copy of our Constitution will be
   available. See our QRZ page at event time. Contact [k6qcb@verizon.net](mailto:k6qcb@verizon.net)
 - Sep 19, 1400Z-2000Z, Fred Harvey House Museum on the Air - KSØLV, Leavenworth, KS.
-  [Pilot Knob Amateur Radio Club](pkarc.org). 14.046 14.304 7.240 21.362. QSL. Steve Rice, 6850 Deer Ridge Dr, Shawnee,
-  KS 66226.
-- Sep 19, 1400Z-2000Z, [State Line Radio Club Annual Picnic W3A](www.statelineradioclub.com), Holtwood, PA. State Line
-  Radio Club. 14.240 21.280. QSL. Edward Reichenbach, 108 PARK CIR, Elkton, MD 21921. State Line Radio Club's Annual
-  picnic at Muddy Run Park in Holtwood, Pa. Public is welcomed!
+  [Pilot Knob Amateur Radio Club](https://pkarc.org). 14.046 14.304 7.240 21.362. QSL. Steve Rice, 6850 Deer Ridge Dr,
+  Shawnee, KS 66226.
+- Sep 19, 1400Z-2000Z, [State Line Radio Club Annual Picnic W3A](https://www.statelineradioclub.com), Holtwood, PA.
+  State Line Radio Club. 14.240 21.280. QSL. Edward Reichenbach, 108 PARK CIR, Elkton, MD 21921. State Line Radio Club's
+  Annual picnic at Muddy Run Park in Holtwood, Pa. Public is welcomed!
 - Sep 19, 1400Z-2359Z, Wright Brothers' First Complete Circular Flight near Dayton, Ohio W8DGN, Bellbrook, OH. Bellbrook
   Amateur Radio Club (BARC). 7.250 14.317 28.425. Certificate. Secretary, P.O. Box 73, Bellbrook, OH 45305. Contact
   [secretary@bellbrookarc.org](mailto:secretary@bellbrookarc.org)

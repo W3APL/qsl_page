@@ -62,14 +62,15 @@ are poor, with the rest of the bands being fair to good. Get out and have fun!!
   51th Lumberjack day from VFW Post 3322 in West Point, CA. Contact: [wptCERT@gmail.com](mailto:wptCERT@gmail.com)
 - Oct 3, 1700Z-2200Z, [Rocklin Maker Faire (K6C)](https://specialevent.arrlsacvalley.org), Rocklin, CA. ARRL Sacramento
   Valley Section. 7.290 14.290 21.390 145.250. QSL. Carol F. Milazzo, PO BOX 665, Citrus Heights, CA 95611-0665.
-- Oct 3, 1300Z-2000Z, The Big Duck Birthday Celebration (w2dq), Riverhead, NY. [Suffolk County Radio Club](scrc.io) .
-  14.220. QSL. Suffolk County Radio Club , PO Box 302, Medford, NY 11763. Help Celebrate the 95th Birthday of the big
-  duck an iconic road side attraction of Long Island. QSL will be returned via club email address please include a SASE.
-- Oct 3-Oct 4, 1900Z-0500Z, [West Valley ARC 65th Anniversary (NY7S)](westvalleyARC.com), Sun City, AZ. West Valley ARC.
-  147.300 14.275 AllStar 63916. QSL. WVARC-65, PO Box 1573, Sun City, AZ 85372.
+- Oct 3, 1300Z-2000Z, The Big Duck Birthday Celebration (w2dq), Riverhead, NY.
+  [Suffolk County Radio Club](https://scrc.io) . 14.220. QSL. Suffolk County Radio Club , PO Box 302, Medford, NY 11763.
+  Help Celebrate the 95th Birthday of the big duck an iconic road side attraction of Long Island. QSL will be returned
+  via club email address please include a SASE.
+- Oct 3-Oct 4, 1900Z-0500Z, [West Valley ARC 65th Anniversary (NY7S)](https://westvalleyarc.com), Sun City, AZ. West
+  Valley ARC. 147.300 14.275 AllStar 63916. QSL. WVARC-65, PO Box 1573, Sun City, AZ 85372.
 - Oct 3, 1200Z-2359Z, World's Largest Coffee Pot and USA 250th Anniversary (W3ZC), Bedford, PA. BCARS -
-  [Bedford County Amateur Radio Society](bcars.org). 7.215 14.255 21.225. QSL. Bedford County Amateur Radio Society, 120
-  W. Watson Street, Bedford, PA 15522. SASE QSL
+  [Bedford County Amateur Radio Society](https://bcars.org). 7.215 14.255 21.225. QSL. Bedford County Amateur Radio
+  Society, 120 W. Watson Street, Bedford, PA 15522. SASE QSL
 - Oct 4, 1100Z-1700Z, Rutherford B Hayes President's Birthday (W8H), Fremont, OH.
   [Sandusky Valley Amateur Radio Club, W8NCK](https://www.W8NCK.org). 7.040 7.265 14.040 14.265. Certificate. David
   Dyke, KZ4CW, 2783 E. State St, Fremont, OH 43420.
