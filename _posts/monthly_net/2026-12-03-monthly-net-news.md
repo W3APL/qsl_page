@@ -1,6 +1,6 @@
 ---
 title: "Monthly Net News December 3, 2026"
-date: 2026-12-03 17:30:00 -0400
+date: 2026-12-03 17:30:00 -0500
 categories: news
 tags: net
 classes: wide

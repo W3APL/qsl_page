@@ -1,6 +1,6 @@
 ---
 title: "Monthly Net News November 5, 2026"
-date: 2026-11-05 17:30:00 -0400
+date: 2026-11-05 17:30:00 -0500
 categories: news
 tags: net
 classes: wide

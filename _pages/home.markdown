@@ -44,8 +44,8 @@ keyer.
 | 6        | 50.064          | CW        | 19        | Halo           | 53' (~16 m)   | 443' (135 m) | Active  |
 | 2        | 144.296         | CW        | 3.5       | Halo           | 57' (~17 m)   | 447' (136 m) | Active  |
 | 0.70     | 432.317         | CW        | 3.2       | Crossed Dipole | 68' (~21 m)   | 458' (140 m) | Active  |
-| 0.33     | 903.056         | CW        | 7         | Halo           | 68' (~21 m)   | 458' (140 m) | Offline |
-| 0.23     | 1296.060        | Morse FSK | 0.3       | Alford Slot    | 125' (~38 m)  | 515' (157 m) | Active  |
+| 0.33     | 903.056         | CW        | 7         | Halo           | 68' (~21 m)   | 458' (140 m) | Offline |
+| 0.23     | 1296.060        | Morse FSK | 0.3       | Alford Slot    | 125' (~38 m)  | 515' (157 m) | Active  |
 
 _Note: Beacons are occasionally taken off the air for maintenance, for APL planned power outages, or when club operators
 are working 10 meters._

@@ -43,6 +43,20 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Restore pre-commit tools from cache
+        uses: actions/cache@v5
+        with:
+          path: ~/.cache/pre-commit
+          key: pre-commit-${{ runner.os }}-${{ hashFiles('.pre-commit-config.yaml') }}
+
+      - name: Check posts and formatting
+        timeout-minutes: 5
+        # The same checks as the local commit hooks. A failure stops the run
+        # here, so the live site stays as it was.
+        run: |
+          pipx install pre-commit==4.7.0
+          make check
+
       - name: Install lftp
         timeout-minutes: 5
         # Try the runner's existing package lists first (fast, no network

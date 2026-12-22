@@ -18,7 +18,7 @@ news for your Weekend Update, on everything that will keep your radio humming, a
 Mostly sunny (as opposed to partly cloudy?) with a 65% chance of Rain on Saturday. Highs in the high 70s to low 80s
 throughout the weekend and lows in the mid 60s. The solar conditions show an SFI of 125 (Higher the better up to about
 300, so not great, and a raise from 108 last week), A index of 11 (lower is better from 0-400, and a raise from 7 last
-week), and K index of 1 (lower better, 1 = quiet Earths magnetic field, down from 2 last week). 10 and 12m are fair to
+week), and K index of 1 (lower better, 1 = quiet Earths magnetic field, down from 2 last week). 10 and 12m are fair to
 poor, with 15m through 80m should be pretty good.
 
 ## Events
@@ -42,12 +42,12 @@ Y’all feel like a bit of a drive, right!?!
 
 ## State QSO Parties
 
-- [Hawaii QSO Party](https://www.hawaiiqsoparty.org) -- 1600Z, Aug 22 to 0400Z, Aug 24, 2026
+- [Hawaii QSO Party](https://www.hawaiiqsoparty.org) -- 1600Z, Aug 22 to 0400Z, Aug 24, 2026
 - [Ohio QSO Party](https://www.ohqp.org) -- 1600Z, Aug 22 to 0400Z, Aug 23, 2026
 
 ## Contests
 
-- 2000Z-2100Z, Aug 21 -  [K1USN Slow Speed Test](http://www.k1usn.com/sst.html) – Worldwide CW slow speed practice.
+- 2000Z-2100Z, Aug 21 - [K1USN Slow Speed Test](http://www.k1usn.com/sst.html) – Worldwide CW slow speed practice.
 - 0600Z, Aug 22 to 0600Z, Aug 23 - [Turkiye HF Contest](https://tahfcontest.com/) – Worldwide CW and SSB contest,
   obviously out of Turkey.
 - 1200Z, Aug 22 to 1200Z, Aug 23 - [YO DX HF Contest](http://www.yodx.ro/) – Worldwide CW and SSB contest out of

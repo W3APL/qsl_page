@@ -74,8 +74,8 @@ works for many Jekyll sites, but WSL matches the build server much more closely.
 ### 2. Get the code
 
 ```sh
-git clone https://github.com/<org-or-user>/w3apl_qsl.git
-cd w3apl_qsl
+git clone https://github.com/W3APL/qsl_page.git
+cd qsl_page
 ```
 
 ### 3. Install Ruby
@@ -128,11 +128,31 @@ restart of `make serve`.
 - **"Address already in use" from `make serve`:** another preview is still running. Stop it, or run
   `bundle exec jekyll serve --drafts --port 4001`.
 
+## Checks before you commit
+
+The repo uses [pre-commit](https://pre-commit.com) to check the files in each commit. Install it
+(`brew install pre-commit` on macOS, or `uv tool install pre-commit`), then turn it on once per clone:
+
+```sh
+make hooks
+```
+
+Each commit then checks for stray invisible spaces, wrong post dates or UTC offsets, Markdown formatting, broken YAML,
+and files over 1000 KB. If Prettier reformats a file, the commit stops so you can review the change; `git add` the file
+and commit again.
+
+- `make check` runs the same checks on every file.
+- `make check-nbsp` lists invisible spaces that came in with pasted text, and `make fix-nbsp` removes them. Ones between
+  a number and its unit, like 100 watts, are kept.
+- `make spell` runs the spell checker. Add recurring terms to `.cspell/club-words.txt`, and one-off names to a
+  `cspell:ignore` comment in the post.
+
 ## Deploying
 
-Pushing to `main` runs the GitHub Action in `.github/workflows/deploy.yml`, which builds the site and mirrors `_site/`
-to <https://qsl.net> over FTP. The workflow can also be run by hand from the Actions tab; manual runs default to a dry
-run that only reports what would change.
+Pushing to `main` runs the GitHub Action in `.github/workflows/deploy.yml`, which runs `make check`, builds the site,
+and mirrors `_site/` to <https://qsl.net> over FTP. If a check fails, nothing is uploaded and the live site stays as it
+was. The workflow can also be run by hand from the Actions tab; manual runs default to a dry run that only reports what
+would change.
 
 ## Theme overrides
 

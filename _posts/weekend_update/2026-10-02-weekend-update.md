@@ -27,8 +27,8 @@ are poor, with the rest of the bands being fair to good. Get out and have fun!!
 
 ## Events
 
-- October 3rd 9am to ???? - The amazing and fatabulous Bacon and Baluns event!!!  Meet at Mikey and Mels for breakfast
-  and then head to the shack for fun and adventure.  Mikey and Mels is located at 8191 Maple Lawn Blvd, Fulton, MD 20759
+- October 3rd 9am to ???? - The amazing and fatabulous Bacon and Baluns event!!! Meet at Mikey and Mels for breakfast
+  and then head to the shack for fun and adventure. Mikey and Mels is located at 8191 Maple Lawn Blvd, Fulton, MD 20759
 - October 2nd through October 6th – [International Space Station Amateur Radio (ARISS)](https://www.ariss.org) ARISS has
   announced an upcoming SSTV event transmitted from the International Space Station (ISS) beginning this coming weekend
   on October 2nd and continuing through October 6th. This is Slow Scan TV (SSTV) Series 33 and will be the first SSTV

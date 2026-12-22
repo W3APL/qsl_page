@@ -1,13 +1,13 @@
 ---
 title: "Weekend Update for 12/11/2026"
-date: 2026-12-11 10:00:00 -0400
+date: 2026-12-11 10:00:00 -0500
 categories: news
 tags: [weekend-update]
 classes: wide
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->
-<!-- cspell:ignore Digi Golfview Gracedale Homewood Jaggard Severna Sprintathon Tri hamfesting -->
+<!-- cspell:ignore Digi Golfview Gracedale Homewood Jaggard Severna Sprintathon Tri hamfesting FGCARC DLARC -->
 
 Drum Roll, Please!! It is time for all the news that is the news for your Weekend Update, on everything that will keep
 your radio humming, and your antennas tuned.
@@ -20,7 +20,7 @@ degrees (ugh… felt like it this morning). This weekend should be much better, 
 Sunday looks like a great day to take my radio for a walk. Winds will be below 10 mph. Solar conditions show an SFI of
 119 (Solar Flux Index—the intensity of solar radio emissions; higher is better up to about 300, so not great, and a drop
 from 127 last week), an A-index of 6 (the daily numerical average of the K-index for Earth's geomagnetic activity; lower
-is better from 0–400, and a drop from 4 last week), and a K-index of 1 (lower is better, with 1 meaning a quiet and
+is better from 0–400, and a rise from 5 last week), and a K-index of 1 (lower is better, with 1 meaning a quiet and
 stable geomagnetic field, and a drop from 2 last week). The 10–12m bands are still poor, with the rest of the bands fair
 to good.
 
@@ -63,7 +63,7 @@ Sorry… no State QSO parties listed for the Months of November and December… 
 
 ## Contest
 
-- December 12th 2200 UTC through December 13th 2359 UTC – ARRL 10-Meter Contest – For amateurs worldwide to exchange QSO
+- December 12th 0000 UTC through December 13th 2359 UTC – ARRL 10-Meter Contest – For amateurs worldwide to exchange QSO
   information with as many stations as possible on the 10-meter band using CW-only, Phone-only, or both modes (Mixed
   category). For more information: <https://www.arrl.org/10-meter>
 

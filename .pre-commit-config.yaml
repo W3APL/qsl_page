@@ -1,0 +1,46 @@
+# Checks that run on the files in each commit. Set up once with "make hooks",
+# run on every file with "make check".
+repos:
+  - repo: local
+    hooks:
+      # Runs first so Prettier never sees the stray spaces.
+      - id: check-nbsp
+        name: Check for stray invisible spaces
+        entry: python3 _scripts/check_nbsp.py
+        language: system
+        files: ^(_posts|_pages)/.*\.(md|markdown)$
+      - id: check-post-dates
+        name: Check post dates and UTC offsets
+        entry: python3 _scripts/check_post_dates.py
+        language: system
+        files: ^_posts/.*\.md$
+      # Settings are in .prettierrc. Markdown only, to leave the config and
+      # theme files as they are.
+      - id: prettier
+        name: Format Markdown with Prettier
+        entry: prettier --write --ignore-unknown
+        language: node
+        additional_dependencies: ["prettier@3.7.4"]
+        files: \.(md|markdown)$
+
+  - repo: https://github.com/DavidAnson/markdownlint-cli2
+    rev: v0.25.0
+    hooks:
+      - id: markdownlint-cli2
+        files: \.(md|markdown)$
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-merge-conflict
+      - id: check-yaml
+      - id: check-added-large-files
+        args: ["--maxkb=1000"]
+
+  # Only runs when asked for, with "make spell".
+  - repo: https://github.com/streetsidesoftware/cspell-cli
+    rev: v10.7.0
+    hooks:
+      - id: cspell
+        files: \.(md|markdown)$
+        stages: [manual]

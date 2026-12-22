@@ -1,6 +1,6 @@
 ---
 title: "Weekend Update for 11/13/2026"
-date: 2026-11-13 10:00:00 -0400
+date: 2026-11-13 10:00:00 -0500
 categories: news
 tags: [weekend-update]
 classes: wide

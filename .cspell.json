@@ -1,0 +1,15 @@
+{
+  "version": "0.2",
+  "language": "en-US",
+  "useGitignore": true,
+  "ignorePaths": [".git", "Gemfile.lock", "_data/ui-text.yml"],
+  "dictionaryDefinitions": [
+    {
+      "name": "club-words",
+      "path": "./.cspell/club-words.txt",
+      "description": "Recurring amateur radio and W3APL terms",
+      "addWords": true
+    }
+  ],
+  "dictionaries": ["club-words"]
+}

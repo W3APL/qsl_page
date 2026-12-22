@@ -24,7 +24,7 @@ with the rest of the bands being fair to good.
 
 ## Events
 
-- September 12th, 2026, 9am-4pm -  2026
+- September 12th, 2026, 9am-4pm - 2026
   [Hagerstown Wings & Wheels Expo](http://hagerstownaviationmuseum.org/wings-wheels/)! – A little out of norm for us,
   but showcased on the Antietam Radio Association. Featuring the Hagerstown Aviation Museum’s extensive collection of
   vintage aircraft built in Hagerstown. 14211 Basore Dr. and parking at 18450 Showalter Rd.
