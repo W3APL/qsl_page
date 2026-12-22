@@ -4,6 +4,9 @@ date: 2026-09-18 10:00:00 -0400
 categories: news
 tags: [weekend-update]
 classes: wide
+excerpt:
+  "The EPARA Hamfest, Liberty Bell and Constitution Week special events, four state QSO parties, and the ARRL 10 GHz &
+  Up contest."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->

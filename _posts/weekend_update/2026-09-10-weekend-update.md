@@ -4,6 +4,9 @@ date: 2026-09-10 10:00:00 -0400
 categories: news
 tags: [weekend-update]
 classes: wide
+excerpt:
+  "Hagerstown Wings & Wheels, a Baltimore POTA foxhunt, 9/11 and Defender's Day special events, and the ARRL September
+  VHF Contest."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->

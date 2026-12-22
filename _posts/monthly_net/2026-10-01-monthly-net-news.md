@@ -4,6 +4,9 @@ date: 2026-10-01 17:30:00 -0400
 categories: news
 tags: net
 classes: wide
+excerpt:
+  "Call sign and band history, a ham's rescue call in Hawaii, new club HF rigs, the APL 5K, CARAFEST, Jamboree on the
+  Air, and October contests."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->

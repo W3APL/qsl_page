@@ -4,6 +4,8 @@ date: 2026-12-11 10:00:00 -0500
 categories: news
 tags: [weekend-update]
 classes: wide
+excerpt:
+  "The ARRL 10-Meter Contest, the 65th anniversary of OSCAR 1, Pearl Harbor special events, and the Tampa Bay Hamfest."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->

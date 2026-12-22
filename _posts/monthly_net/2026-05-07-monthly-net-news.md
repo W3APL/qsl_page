@@ -4,6 +4,9 @@ date: 2026-05-07 17:30:00 -0400
 categories: news
 tags: net
 classes: wide
+excerpt:
+  "Early ham radio history, Museum Ships Weekend, the ISS SSTV event, Dayton Hamvention, Hike Across Maryland, and the
+  Armed Forces Day Crossband Test."
 ---
 
 <!-- cspell:ignore Valeri -->

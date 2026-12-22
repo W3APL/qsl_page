@@ -4,10 +4,13 @@ date: 2026-11-13 10:00:00 -0500
 categories: news
 tags: [weekend-update]
 classes: wide
+excerpt:
+  "Activating W1AW/3 for Maryland, Articles of Confederation special events, the WAE RTTY contest, and more of the
+  weekend's contests."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->
-<!-- cspell:ignore Fook Harleysville Oldtime Sprintathon -->
+<!-- cspell:ignore Fook Harleysville Oldtime Sprintathon WVARC JIDX -->
 
 Drum Roll, Please!! It is time for all the news that is the news for your Weekend Update, on everything that will keep
 your radio humming, and your antennas tuned. This update is also available on the Clubs Discord channel. Check it out!
@@ -20,7 +23,7 @@ lows down in the mid to high 30s. Thankfully no rain (snow), though there was a 
 Maryland. Still time before it gets to be a horrible condition to set up and operate outside. Just no touching your
 tongue to the antenna… Didn’t work out well for the kid from “A Christmas Story”. The solar conditions show an SFI of
 116 (solar flux index (SFI) is the intensity of solar radio emissions. Higher the better up to about 300, so not great,
-and a drop from 89 two weeks ago… I missed last week as I was out), A index of 4 ( daily numerical average of the K
+and a rise from 89 two weeks ago… I missed last week as I was out), A index of 4 ( daily numerical average of the K
 Index of Earth's geomagnetic field and activity. The lower the better from 0-400, and the same as two weeks ago), and K
 index of 1 (lower is better, 1= Very quiet and stable Earths magnetic field, the same as two weeks ago). 10-12m are
 poor, with the rest of the bands being fair to good.

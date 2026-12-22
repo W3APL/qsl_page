@@ -26,9 +26,13 @@ style="max-width:50%"}
 
 [See all posts]({{ '/posts/' | relative_url }})
 
+## Joining W3APL
+
+For information on joining the club, see the W3APL page on the internal APL wiki.
+
 ## Monthly Net
 
-On the first thursday of the month at 17:30 ET, the club holds a net that is open to the public on the
+On the first Thursday of the month at 17:30 ET, the club holds a net that is open to the public on the
 [Columbia Amateur Radio Association](https://www.columbiaara.org) repeater:
 
 147.135 MHz/+0.6 MHz - PL 156.7 Hz

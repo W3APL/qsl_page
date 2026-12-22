@@ -4,6 +4,9 @@ date: 2026-12-18 10:00:00 -0500
 categories: news
 tags: [weekend-update]
 classes: wide
+excerpt:
+  "A cold weekend forecast, the CQ Santa Net, Edwin Armstrong and Levittown special events, the ARRL Rookie Roundup, and
+  more contests."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->

@@ -4,6 +4,9 @@ date: 2026-10-30 10:00:00 -0400
 categories: news
 tags: [weekend-update]
 classes: wide
+excerpt:
+  "Halloween special events, the Edmund Fitzgerald and War of the Worlds anniversaries, the ARRL EME contest, and the
+  Zombie Shuffle."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->

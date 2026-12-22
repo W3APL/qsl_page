@@ -4,6 +4,9 @@ date: 2026-10-02 17:00:00 -0400
 categories: news
 tags: [weekend-update]
 classes: wide
+excerpt:
+  "Bacon and Baluns, CARAFEST, the Red Rose HamFest, ARISS from the space station, Fire Prevention Week stations, and
+  the California QSO Party."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->

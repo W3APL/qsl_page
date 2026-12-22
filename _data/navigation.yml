@@ -1,4 +1,10 @@
 main:
+  - title: "Posts"
+    url: /posts/
+  - title: "Monthly Net"
+    url: /#monthly-net
+  - title: "Beacons"
+    url: /#beacons
   - title: "W3APL on QRZ"
     url: https://www.qrz.com/db/W3APL
 

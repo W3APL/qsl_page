@@ -4,6 +4,9 @@ date: 2026-08-21 10:00:00 -0400
 categories: news
 tags: [weekend-update]
 classes: wide
+excerpt:
+  "NS Savannah and Green Valley special event stations, hamfests in Huntsville and Tampa, the Hawaii and Ohio QSO
+  parties, and more contests."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->

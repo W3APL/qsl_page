@@ -4,6 +4,9 @@ date: 2026-12-03 17:30:00 -0500
 categories: news
 tags: net
 classes: wide
+excerpt:
+  "Fessenden's 1906 broadcast and OSCAR I, the Santa Net, HamSCI's Meteor Scatter QSO Party, an ARDC survey, and the
+  club's ISS SSTV images."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->

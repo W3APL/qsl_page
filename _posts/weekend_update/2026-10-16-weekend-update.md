@@ -4,6 +4,9 @@ date: 2026-10-16 10:30:00 -0400
 categories: news
 tags: [weekend-update]
 classes: wide
+excerpt:
+  "Jamboree on the Air, POTA's Support Your Parks weekend, the St. Mary's County tailgate, Chuck Berry's 100th, and two
+  state QSO parties."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->

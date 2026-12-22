@@ -4,6 +4,9 @@ date: 2026-11-05 17:30:00 -0500
 categories: news
 tags: net
 classes: wide
+excerpt:
+  "KDKA, Sputnik, and licensing history, the Pocket Shack app, the club's satellite antennas, training classes, and ARRL
+  November Sweepstakes."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->

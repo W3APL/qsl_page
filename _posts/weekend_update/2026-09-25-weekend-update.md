@@ -4,6 +4,9 @@ date: 2026-09-25 17:00:00 -0400
 categories: news
 tags: [weekend-update]
 classes: wide
+excerpt:
+  "The CQ WW RTTY Contest, the Maine QSO Party, and special events from Fort Mott, a Baltimore Liberty ship, and the
+  Villa Rica Gold Rush."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->

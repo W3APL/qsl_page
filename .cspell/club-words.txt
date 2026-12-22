@@ -51,7 +51,9 @@ SOTA
 SSTV
 Winlink
 YOTA
+
 # Build and deploy tooling
+callsigns
 endfor
 lftp
 libyaml

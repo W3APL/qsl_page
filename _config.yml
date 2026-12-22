@@ -24,12 +24,17 @@ description: >- # this means to ignore newlines until "baseurl:"
   The QSL Home to the Johns Hopkins Applied Physics Labs (APL) Amateur Radio
   Club, W3APL.
 baseurl: "/w3apl" # the subpath of your site, e.g. /blog
-url: "https://qsl.net" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://www.qsl.net" # the base hostname & protocol for your site, e.g. http://example.com
 domain: qsl.net
 locale: "en-US"
 timezone: America/New_York
 title_separator: "|"
 markdown: kramdown
+
+# Site search. Index the full text of each post, not just the first 50 words,
+# so searches find callsigns and events further down.
+search: true
+search_full_content: true
 
 # Build settings
 #theme: minima

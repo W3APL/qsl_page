@@ -4,6 +4,9 @@ date: 2026-07-09 17:30:00 -0400
 categories: news
 tags: net
 classes: wide
+excerpt:
+  "Ham radio history from 1914 to 1970, our Field Day recap, the 13 Colonies event, SOTA trips to Sugarloaf and Spruce
+  Knob, and the IARU HF Championship."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->

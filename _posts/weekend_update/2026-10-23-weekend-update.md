@@ -4,6 +4,9 @@ date: 2026-10-23 10:30:00 -0400
 categories: news
 tags: [weekend-update]
 classes: wide
+excerpt:
+  "The SOTA Appalachia Workshop, Oktoberfest in Harrisburg, the Columbia Maker Faire, School Club Roundup, and the CQ
+  Worldwide DX SSB contest."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->

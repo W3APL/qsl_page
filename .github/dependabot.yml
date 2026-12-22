@@ -1,0 +1,23 @@
+# Opens a pull request each month when the tools below have updates.
+#
+# Ruby gems are left out on purpose. Update those by hand with "bundle update",
+# then check _includes/footer.html (see the README).
+version: 2
+updates:
+  # Actions used in .github/workflows/
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
+
+  # Hooks in .pre-commit-config.yaml
+  - package-ecosystem: pre-commit
+    directory: "/"
+    schedule:
+      interval: monthly
+    groups:
+      hooks:
+        patterns: ["*"]

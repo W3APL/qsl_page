@@ -4,6 +4,9 @@ date: 2026-10-09 10:30:00 -0400
 categories: news
 tags: [weekend-update]
 classes: wide
+excerpt:
+  "Hamfests in Maugansville and Mullica Hill, special events from Sapelo Island to Sasquatch, three state QSO parties,
+  and more contests."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->

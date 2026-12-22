@@ -4,6 +4,9 @@ date: 2026-11-20 10:00:00 -0500
 categories: news
 tags: [weekend-update]
 classes: wide
+excerpt:
+  "The MDC Section EchoLink Net, General class training in Westminster, the W6SFM Bug Roundup, and ARRL November
+  Sweepstakes Phone."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->

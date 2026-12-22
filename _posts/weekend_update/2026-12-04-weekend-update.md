@@ -4,6 +4,9 @@ date: 2026-12-04 10:00:00 -0500
 categories: news
 tags: [weekend-update]
 classes: wide
+excerpt:
+  "Pearl Harbor special event stations, the CQ Santa Net, W3APL license testing, Christmas in Bethlehem, and the ARRL
+  160-Meter Contest."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->

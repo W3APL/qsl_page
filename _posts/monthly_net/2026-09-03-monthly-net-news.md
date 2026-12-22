@@ -4,6 +4,9 @@ date: 2026-09-03 17:30:00 -0400
 categories: news
 tags: net
 classes: wide
+excerpt:
+  "W1AW and Hurricane Watch Net history, a $1 million gift to ARRL, Green Bank SOTA rules, VE testing, our lighthouse
+  activation, and fall hamfests."
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->

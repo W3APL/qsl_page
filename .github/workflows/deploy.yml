@@ -49,13 +49,27 @@ jobs:
           path: ~/.cache/pre-commit
           key: pre-commit-${{ runner.os }}-${{ hashFiles('.pre-commit-config.yaml') }}
 
-      - name: Check posts and formatting
+      - name: Check for errors
         timeout-minutes: 5
-        # The same checks as the local commit hooks. A failure stops the run
-        # here, so the live site stays as it was.
+        # A wrong post date, broken YAML, leftover merge conflict, or similar
+        # stops the run here, so the live site stays as it was.
+        env:
+          SKIP: check-nbsp,markdownlint-cli2,prettier
         run: |
           pipx install pre-commit==4.7.0
           make check
+
+      - name: Check formatting (warnings only)
+        timeout-minutes: 5
+        # Posts added directly on GitHub skip the local commit hooks, so
+        # formatting problems are reported but don't hold up the deploy.
+        # Prettier edits files in place, so put them back afterward.
+        run: |
+          for hook in check-nbsp markdownlint-cli2 prettier; do
+            pre-commit run "$hook" --all-files --show-diff-on-failure ||
+              echo "::warning title=Formatting::$hook found problems, see the log. Run 'make check' locally to fix them."
+          done
+          git restore .
 
       - name: Install lftp
         timeout-minutes: 5
@@ -111,6 +125,9 @@ jobs:
           ONLY_NEWER: ${{ !inputs.full_upload && '--only-newer' || '' }}
         # The ssl settings require an encrypted connection and a valid
         # certificate, so the password is never sent in the clear.
+        # use-temp-file and --overwrite upload each file under a temporary
+        # name, then swap it in, so a dropped connection can't leave a page
+        # missing or cut short.
         run: |
           test -n "$FTP_USER" || { echo "::error::QSL_FTP_USER variable is not set"; exit 1; }
           test -n "$LFTP_PASSWORD" || { echo "::error::QSL_FTP_PASSWORD secret is not set"; exit 1; }
@@ -122,12 +139,13 @@ jobs:
           set ssl:verify-certificate yes
           set ssl:check-hostname yes
           set ftp:passive-mode on
+          set xfer:use-temp-file yes
           set net:timeout 30
           set net:max-retries 3
           set net:reconnect-interval-base 5
           open --env-password -u "$FTP_USER" "$FTP_HOST"
           cd "$REMOTE_DIR"
-          mirror --reverse --delete --verbose --parallel=4 $ONLY_NEWER $DRY_RUN \
+          mirror --reverse --delete --overwrite --verbose --parallel=4 $ONLY_NEWER $DRY_RUN \
             --exclude '^ftp/' \
             _site/ .
           bye
