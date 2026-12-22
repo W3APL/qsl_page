@@ -150,9 +150,9 @@ and commit again.
 ## Deploying
 
 Pushing to `main` runs the GitHub Action in `.github/workflows/deploy.yml`, which runs `make check`, builds the site,
-and mirrors `_site/` to <https://qsl.net> over FTP. If a check fails, nothing is uploaded and the live site stays as it
-was. The workflow can also be run by hand from the Actions tab; manual runs default to a dry run that only reports what
-would change.
+and mirrors `_site/` to <https://qsl.net> over encrypted FTP (FTPS). If a check fails, nothing is uploaded and the live
+site stays as it was. The workflow can also be run by hand from the Actions tab; manual runs default to a dry run that
+only reports what would change.
 
 ## Theme overrides
 

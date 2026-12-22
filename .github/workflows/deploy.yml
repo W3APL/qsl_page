@@ -109,12 +109,18 @@ jobs:
           # Upload only files newer than the server's copy, unless a full
           # upload was requested. Deletions happen either way.
           ONLY_NEWER: ${{ !inputs.full_upload && '--only-newer' || '' }}
+        # The ssl settings require an encrypted connection and a valid
+        # certificate, so the password is never sent in the clear.
         run: |
           test -n "$FTP_USER" || { echo "::error::QSL_FTP_USER variable is not set"; exit 1; }
           test -n "$LFTP_PASSWORD" || { echo "::error::QSL_FTP_PASSWORD secret is not set"; exit 1; }
           lftp <<EOF
           set cmd:fail-exit yes
-          set ftp:ssl-allow no
+          set ftp:ssl-allow yes
+          set ftp:ssl-force yes
+          set ftp:ssl-protect-data yes
+          set ssl:verify-certificate yes
+          set ssl:check-hostname yes
           set ftp:passive-mode on
           set net:timeout 30
           set net:max-retries 3
