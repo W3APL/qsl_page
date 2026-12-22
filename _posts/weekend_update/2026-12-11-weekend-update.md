@@ -12,9 +12,6 @@ classes: wide
 Drum Roll, Please!! It is time for all the news that is the news for your Weekend Update, on everything that will keep
 your radio humming, and your antennas tuned.
 
-This update is also available on the Club's Discord channel. Check it out!
-<https://discord.com/channels/1538926885923463250/1558113081286991925>
-
 # Weather
 
 Today will continue to be a bit soggy, with rain continuing into the evening, highs in the low 50s, and a low around 31
