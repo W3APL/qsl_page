@@ -1,0 +1,21 @@
+# Store text files with LF line endings, and check them out that way on every
+# computer, Windows included. Matches "endOfLine": "lf" in .prettierrc.
+* text=auto eol=lf
+
+# Show the enclosing heading, function, or rule in diffs.
+*.md        diff=markdown
+*.markdown  diff=markdown
+*.py        diff=python
+*.scss      diff=css
+
+# Never convert or text-diff these.
+*.gif   binary
+*.ico   binary
+*.jpeg  binary
+*.jpg   binary
+*.pdf   binary
+*.png   binary
+*.webp  binary
+
+# Written by Bundler, so GitHub collapses it in diffs.
+Gemfile.lock  linguist-generated
