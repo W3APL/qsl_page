@@ -10,7 +10,7 @@ excerpt:
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->
-<!-- cspell:ignore Alexanderson Binkley Gobeklitepe Grimeton Karahantepe Luray Maugansville Sanliurfa Tas Tepeler -->
+<!-- cspell:ignore Alexanderson Binkley Gobeklitepe Grimeton Karahantepe Luray Maugansville Sanliurfa Tas Tepeler Trac Bioenno COWEN -->
 
 _The 33rd Monthly Net since we restarted in February 2024_
 
@@ -22,7 +22,7 @@ _The 33rd Monthly Net since we restarted in February 2024_
 - October 4th, 1927 - After the creation of the Federal Radio Commission (precursor to the FCC) that same year, an
   International Radio Telegraph Conference was held in Washington, DC. While amateur radio was truly international, word
   was filtered out of Europe and the Far East that many governments were definitely ANTI amateur radio. A significant
-  effect of the conference was the 745 nations attending started hammering out international treaties covering the known
+  effect of the conference was the 74 nations attending started hammering out international treaties covering the known
   radio spectrum. The result was the now familiar 160m, 80m, 40m and 20m bands we know and love, and the specific
   frequencies allowed in each.
 - October 1st, 1928 - Another decision by the conference was designation of call signs (originally called “call

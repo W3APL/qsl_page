@@ -10,7 +10,7 @@ excerpt:
 ---
 
 <!-- markdownlint-disable-next-line MD013 -->
-<!-- cspell:ignore Newington Davidsonville Galm Bellbrook Bergholz Borko Bowdon Bruynswick Corsano Cucamonga Duesenberg Elkton Ephrata Flatts Harleysville Herkimer Holtwood Klub Layfield Lindenhurst Lukins Mader Odenton Paltz Patuxent Pemberton Pennsburg Pennsville Rankins Reichenbach Rica Sangamon Shel Shenango Skavinsky Sombrerete Sprintathon Stillwater Stroudsburg Tri Ulis Waseca -->
+<!-- cspell:ignore IARN BARC Bellbrook Bergholz Borko Bowdon Bruynswick CPOTA Corsano Cucamonga Davisville Duesenberg EPARA Elkton Ephrata FRVA Flatts GSBARC Galm Harleysville Herkimer Holtwood KSØLV Klub Layfield Lindenhurst Lukins Mader Newington OMARC Odenton PAARC Paltz Patuxent Pemberton Pennsburg Pennsville Rankins Reichenbach Rica SEANET Sangamon Shel Shenango Skavinsky Sombrerete Sprintathon Stillwater Stroudsburg Ulis Waseca -->
 
 _The 32nd Monthly Net since we restarted in February 2024_
 
@@ -29,7 +29,7 @@ _The 32nd Monthly Net since we restarted in February 2024_
 - September 11, 1958 - the FCC came to a decision: "our" 11 meter band would be removed from us and turned over to the
   new [Class C and Class D Citizens Band][cb]
 - September 1965, Hurricane Betsy hit Florida, the Bahamas, and the central US Gulf Cost. Gerald E. “Jerry” Murphy,
-  K8YUW, then 28 years old, was stationed at the U.S. Naval Mobile Construction Battalion Center in Davidsonville, Rhode
+  K8YUW, then 28 years old, was stationed at the U.S. Naval Mobile Construction Battalion Center in Davisville, Rhode
   Island. “During his time off, he handled countless phone patches and messages to and from military-deployed personnel
   as a member of the [Intercontinental Amateur Radio Net (IARN)][iarn] on 14.320 MHz. The public was becoming concerned.
   In 1965, there wasn’t any access to 24-hour news and weather reports. Murphy suggested to the IARN net manager to move

@@ -5,6 +5,8 @@ main:
     url: /posts/
   - title: "Monthly Net"
     url: /#monthly-net
+  - title: "Local Ham Radio"
+    url: /local-ham-radio/
   - title: "Beacons"
     url: /#beacons
   - title: "W3APL on QRZ"
